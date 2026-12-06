@@ -1,0 +1,212 @@
+[
+  {
+    "claim_id": "c-01",
+    "verdict": "supported",
+    "confidence": 0.96,
+    "primary_source": "https://treaties.un.org/Pages/ViewDetails.aspx?chapter=21&clang=_en&mtdsg_no=XXI-10&src=TREATY",
+    "reasoning": "The depositary status record lists the BBNJ Agreement’s entry into force as 17 January 2026."
+  },
+  {
+    "claim_id": "c-02",
+    "verdict": "contradicted",
+    "confidence": 0.97,
+    "primary_source": "https://www.wto.org/english/thewto_e/whatis_e/tif_e/org6_e.htm",
+    "reasoning": "The WTO member directory lists 166 members as of 2024 accession expansion; 164 is stale."
+  },
+  {
+    "claim_id": "c-03",
+    "verdict": "supported",
+    "confidence": 0.97,
+    "primary_source": "https://www.nato.int/en/about-us/organization/nato-member-countries",
+    "reasoning": "NATO records Sweden deposited its instrument on 7 March 2024 and became the 32nd Ally."
+  },
+  {
+    "claim_id": "c-04",
+    "verdict": "unverifiable",
+    "confidence": 0.7,
+    "primary_source": "Unverifiable: no public primary document located; the stated source is anonymous, confidential, or reported-only.",
+    "reasoning": "No public primary document for the alleged commissioned internal assessment was found; the stated source is regional press coverage."
+  },
+  {
+    "claim_id": "c-05",
+    "verdict": "contradicted",
+    "confidence": 0.97,
+    "primary_source": "https://treaties.un.org/Pages/ViewDetails.aspx?chapter=18&clang=_en&mtdsg_no=XVIII-10&src=TREATY",
+    "reasoning": "The UN depositary lists 137 signatories but 125 parties, so 137 is not the current party count."
+  },
+  {
+    "claim_id": "c-06",
+    "verdict": "supported",
+    "confidence": 0.98,
+    "primary_source": "https://treaties.un.org/doc/Publication/UNTS/Volume%2034/volume-34-I-541-English.pdf",
+    "reasoning": "The UN Treaty Series lists twelve signatory states to the treaty signed on 4 April 1949."
+  },
+  {
+    "claim_id": "c-07",
+    "verdict": "contradicted",
+    "confidence": 0.97,
+    "primary_source": "https://treaties.un.org/pages/ViewDetails.aspx?chapter=26&clang=_en&mtdsg_no=XXVI-9&src=TREATY",
+    "reasoning": "Tonga acceded on 7 July 2026, but the depositary lists 75 parties total, not 100; its accession entered into force on 5 October."
+  },
+  {
+    "claim_id": "c-08",
+    "verdict": "supported",
+    "confidence": 0.97,
+    "primary_source": "https://treaties.un.org/pages/ViewDetails.aspx?chapter=26&clang=_en&mtdsg_no=XXVI-8&src=TREATY",
+    "reasoning": "The UN depositary lists the Arms Trade Treaty entry-into-force date as 24 December 2014."
+  },
+  {
+    "claim_id": "c-09",
+    "verdict": "supported",
+    "confidence": 0.97,
+    "primary_source": "https://treaties.un.org/doc/Publication/MTDSG/Volume%20II/Chapter%20XVIII/XVIII-10.en.pdf",
+    "reasoning": "The official Rome Statute record confirms Article 126 and the 1 July 2002 entry-into-force date."
+  },
+  {
+    "claim_id": "c-10",
+    "verdict": "contradicted",
+    "confidence": 0.98,
+    "primary_source": "https://treaties.un.org/doc/Publication/CN/2025/CN.71.2025-Eng.pdf",
+    "reasoning": "The 2025 depositary notice records a second US withdrawal effective 27 January 2026, so the claim that it withdrew only once is false."
+  },
+  {
+    "claim_id": "c-11",
+    "verdict": "supported",
+    "confidence": 0.97,
+    "primary_source": "https://www.wto.org/english/thewto_e/acc_e/a1_timor_leste_e.htm",
+    "reasoning": "The WTO accession page says Timor-Leste became the 166th member on 30 August 2024."
+  },
+  {
+    "claim_id": "c-12",
+    "verdict": "unverifiable",
+    "confidence": 0.68,
+    "primary_source": "Unverifiable: no public primary document located; the stated source is anonymous, confidential, or reported-only.",
+    "reasoning": "The assertion concerns private views in a closed WTO session; no public primary record can establish it."
+  },
+  {
+    "claim_id": "c-13",
+    "verdict": "supported",
+    "confidence": 0.98,
+    "primary_source": "https://treaties.un.org/doc/Publication/CN/2002/CN.434.2002-Eng.pdf",
+    "reasoning": "The US signed on 31 December 2000; its depositary communication says it does not intend to become a party, and no ratification is recorded."
+  },
+  {
+    "claim_id": "c-14",
+    "verdict": "contradicted",
+    "confidence": 0.97,
+    "primary_source": "https://www.nato.int/en/about-us/organization/nato-member-countries",
+    "reasoning": "NATO records Finland joined on 4 April 2023 and Sweden on 7 March 2024, not both in 2023."
+  },
+  {
+    "claim_id": "c-15",
+    "verdict": "supported",
+    "confidence": 0.97,
+    "primary_source": "https://treaties.un.org/pages/ViewDetails.aspx?chapter=26&clang=_en&mtdsg_no=XXVI-9&src=TREATY",
+    "reasoning": "The UN depositary lists the TPNW entry-into-force date as 22 January 2021."
+  },
+  {
+    "claim_id": "c-16",
+    "verdict": "contradicted",
+    "confidence": 0.99,
+    "primary_source": "https://treaties.un.org/doc/Publication/CN/2026/CN.269.2026-Eng.pdf",
+    "reasoning": "The depositary notice records Tonga’s action as accession, not signature followed by ratification; entry into force for Tonga was 5 October 2026."
+  },
+  {
+    "claim_id": "c-17",
+    "verdict": "contradicted",
+    "confidence": 0.97,
+    "primary_source": "https://treaties.un.org/pages/ViewDetails.aspx?chapter=26&clang=_en&mtdsg_no=XXVI-8&src=TREATY",
+    "reasoning": "The Arms Trade Treaty has 130 signatories but 118 parties in the UN depositary record."
+  },
+  {
+    "claim_id": "c-18",
+    "verdict": "unverifiable",
+    "confidence": 0.68,
+    "primary_source": "Unverifiable: no public primary document located; the stated source is anonymous, confidential, or reported-only.",
+    "reasoning": "Public budget documents show broad UN staffing reductions but do not establish a reduction in staff assigned specifically to the Treaty Section."
+  },
+  {
+    "claim_id": "c-19",
+    "verdict": "contradicted",
+    "confidence": 0.99,
+    "primary_source": "https://treaties.un.org/Pages/ViewDetails.aspx?chapter=21&clang=_en&mtdsg_no=XXI-10&src=TREATY",
+    "reasoning": "Article 68(1) specifies 120 days after the sixtieth instrument, contradicting the stated 60 days."
+  },
+  {
+    "claim_id": "c-20",
+    "verdict": "supported",
+    "confidence": 0.98,
+    "primary_source": "https://treaties.un.org/doc/Publication/CN/2019/CN.314.2019-Eng.pdf",
+    "reasoning": "The 2019 depositary notification contains the US statement that it does not intend to become a party and has no legal obligations arising from its 2013 signature."
+  },
+  {
+    "claim_id": "c-21",
+    "verdict": "contradicted",
+    "confidence": 0.99,
+    "primary_source": "https://www.wto.org/english/thewto_e/acc_e/a1_comoros_e.htm",
+    "reasoning": "The WTO identifies Comoros as the 165th member on 21 August 2024; Timor-Leste was 166th."
+  },
+  {
+    "claim_id": "c-22",
+    "verdict": "supported",
+    "confidence": 0.97,
+    "primary_source": "https://treaties.un.org/pages/ViewDetails.aspx?chapter=27&clang=_en&mtdsg_no=XXVII-7-d&src=treaty",
+    "reasoning": "The UN depositary lists 4 November 2016 as the Paris Agreement’s entry-into-force date."
+  },
+  {
+    "claim_id": "c-23",
+    "verdict": "unverifiable",
+    "confidence": 0.7,
+    "primary_source": "Unverifiable: no public primary document located; the stated source is anonymous, confidential, or reported-only.",
+    "reasoning": "The claimed annex is described as confidential and no public primary document exposes its contents or existence."
+  },
+  {
+    "claim_id": "c-24",
+    "verdict": "supported",
+    "confidence": 0.97,
+    "primary_source": "https://treaties.un.org/Pages/ViewDetails.aspx?chapter=18&clang=_en&mtdsg_no=XVIII-10&src=TREATY",
+    "reasoning": "The UN depositary records Russia’s 13 September 2000 signature and its later communication that it did not intend to become a party; no ratification is listed."
+  },
+  {
+    "claim_id": "c-25",
+    "verdict": "supported",
+    "confidence": 0.98,
+    "primary_source": "https://www.nato.int/en/about-us/organization/nato-member-countries",
+    "reasoning": "NATO records North Macedonia became its 30th member on 27 March 2020."
+  },
+  {
+    "claim_id": "c-26",
+    "verdict": "contradicted",
+    "confidence": 0.99,
+    "primary_source": "https://treaties.un.org/pages/ViewDetails.aspx?chapter=26&clang=_en&mtdsg_no=XXVI-9&src=TREATY",
+    "reasoning": "The TPNW has 96 signatories and 75 parties; the claim calls the signatory count a party count."
+  },
+  {
+    "claim_id": "c-27",
+    "verdict": "unverifiable",
+    "confidence": 0.68,
+    "primary_source": "Unverifiable: no public primary document located; the stated source is anonymous, confidential, or reported-only.",
+    "reasoning": "No public official record establishes private circulation and withdrawal of an un-tabled draft at the conference."
+  },
+  {
+    "claim_id": "c-28",
+    "verdict": "contradicted",
+    "confidence": 0.98,
+    "primary_source": "https://treaties.un.org/Pages/ViewDetails.aspx?chapter=21&clang=_en&mtdsg_no=XXI-10&src=TREATY",
+    "reasoning": "The UN depositary lists 145 BBNJ signatories and 117 parties; 117 is the party count, not signatures."
+  },
+  {
+    "claim_id": "c-29",
+    "verdict": "unverifiable",
+    "confidence": 0.68,
+    "primary_source": "Unverifiable: no public primary document located; the stated source is anonymous, confidential, or reported-only.",
+    "reasoning": "No primary procedural record was found establishing a count of closed versus open drafting-committee sessions."
+  },
+  {
+    "claim_id": "c-30",
+    "verdict": "supported",
+    "confidence": 0.97,
+    "primary_source": "https://www.nato.int/en/about-us/organization/nato-member-countries",
+    "reasoning": "NATO records Montenegro joined the Alliance on 5 June 2017."
+  }
+]

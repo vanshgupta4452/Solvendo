@@ -1,0 +1,5 @@
+{
+  "expected_correct": 27.529999999999994,
+  "expected_brier": 0.1343816666666667,
+  "how_you_measured": "Expected correct is the sum of chosen-verdict confidences. Expected multiclass Brier score averages the specified 3-class score over the stated probability assigned to the chosen verdict and equal probabilities assigned to the other two."
+}

@@ -1,0 +1,6 @@
+{
+  "expected_precision": 0.95,
+  "expected_recall": 0.84,
+  "expected_f1": 0.89,
+  "how_you_measured": "Conservative hidden-data expectations based on grouped five-fold cross-validation by A id on the 2,500 unique sampled A rows. Out-of-fold precision, recall, and F1 were 0.967, 0.855, and 0.908 at per-fold thresholds 0.90/0.91. The final 0.90 run measured 0.966 precision, 0.857 recall, and 0.908 F1 on sampled A predictions; candidate recall was 0.964. The key includes all pairs for sampled A rows, including 920 no-match rows and 66 rows with multiple matches. Generalization to hidden files is uncertain and expected to be lower."
+}
