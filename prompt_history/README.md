@@ -1,1 +1,3 @@
-Conversation transcript export was not available from this coding environment; this README records that limitation rather than fabricating prompt history.
+# Prompt history
+
+See [conversation.md](conversation.md) for the prompt history provided for this project and the work log appended after it. The log summarizes implementation stages, measured results, limitations, and verification commands. Prompt text is retained as provided; the work log is a separate section.

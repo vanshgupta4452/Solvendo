@@ -50,7 +50,7 @@ problem_b/
   validate_answers.py, brier.py, expected_score.py, check_evidence.py
   check_format.py                                 # supplied format checker
 
-prompt_history/README.md                          # transcript export limitation
+prompt_history/conversation.md                    # prompt history followed by implementation and test log
 ```
 
 ## Requirements
